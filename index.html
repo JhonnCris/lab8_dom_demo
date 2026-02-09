@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom JavaScript</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #a8d5d4;
+            background-image: url();
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .id {
+            color: #333;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .description {
+            color: #3a3a3ad7;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        input {
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2177d3dd;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 340px;
+            margin: auto;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+            transform: translateY(-5px);
+
+        }
+        .cointainer {
+            padding: 2px 16px;
+        }
+        .card img {
+            border-radius: 40%;
+            margin-bottom: 20px;
+        }
+    </style>
+    <center>
+    <h1 class="id">JavaScript</h1>
+    <p class="description">
+        This is a JavaScript exercise to manipulate the DOM.
+         You will be required to select elements, modify their content, and change their styles using JavaScript. 
+         This exercise will help you understand how to interact with the DOM and make dynamic changes to your web page.
+    </p>
+    <div class="card"> 
+        <img src="pngtree-outline-user-icon-png-image_5045523.jpg" alt="User Icon" style="width:100%"> 
+          <div class="cointainer">
+    <input type="text" id="Nameinput" placeholder="Enter your name">
+    <input type="number" id="Ageinput" placeholder="Enter your age">
+    <br><button id="submitBtn">Submit</button>
+    <div id="output"></div>
+    <script src="script.js"></script>
+   </center>
+    </div>
+  </div>
+</body>
+</html>
